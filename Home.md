@@ -37,3 +37,15 @@ Welcome to the ConnecteDotServer wiki!
     * Upgrade a plan
       * **UPDATE** to new plan (cost , devicetypes[min:1], respective count[>0] , previous_plan)
       * **UPDATE** previous plan state to **_old_**
+* Developer
+  * Manage my own account
+    * create developer account
+    * reset password
+  * Manage devicetypes
+    * create a new devicetype
+    * request to Release/Block/Unblock/Delete devicetype
+    * release new hardware version
+    * release new firmware version
+    * manage mapping between hardware and firmware versions
+  * Manage devices
+    * device auto-registration
